@@ -165,6 +165,10 @@
     {"id": "KONA_WIDE_OPEN_THROTTLE", "path": "Engine", "fmt": {"bix": 72,  "len": 8, "max": 255, "unit": "scalar" }, "name": "Wide open throttle"},
     {"id": "KONA_KNOCK_DETECTED_7E0", "path": "Engine", "fmt": {"bix": 168, "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock detected"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E006"}, "freq": 1,
+  "signals": [
+    {"id": "KONA_FUEL_RAIL_LOW_P", "path": "Fuel", "fmt": {"bix": 352, "len": 16, "blsb": true, "max": 6553, "div": 10, "unit": "kilopascal" }, "name": "Fuel rail low pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E00D"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
     {"id": "KONA_MISFIRES_C1_CUR",                                "path": "Engine", "fmt": {"bix": 48,  "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Misfires, current, cylinder 1"},
@@ -181,6 +185,10 @@
     {"id": "KONA_CATALYST_DAMAGING_MISFIRES_TOTAL_C4",            "path": "Engine", "fmt": {"bix": 352, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Catalyst damaging misfires total, cylinder 4"},
     {"id": "KONA_EMISSION_RELEVANT_MISFIRES_TOTAL_ALL_CYLINDERS", "path": "Engine", "fmt": {"bix": 432, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Emission relevant misfires total all cylinders"},
     {"id": "KONA_CATALYST_DAMAGING_MISFIRES_TOTAL_ALL_CYLINDERS", "path": "Engine", "fmt": {"bix": 448, "len": 16, "blsb": true, "max": 65535, "unit": "scalar" }, "name": "Catalyst damaging misfires total all cylinders"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E00E"}, "freq": 1,
+  "signals": [
+    {"id": "KONA_ENG_RUNNING_TIME_TOT", "path": "Engine", "fmt": {"bix": 80, "len": 16, "blsb": true, "max": 393210, "mul": 6, "unit": "minutes" }, "name": "Engine running time total"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "E010"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2027 },
   "signals": [
@@ -236,6 +244,11 @@
     {"id": "KONA_INJ_IMPULSE_3_CYL_3",  "path": "Engine", "fmt": {"bix": 360, "len": 16, "blsb": true,   "max": 2621.4,                                         "div": 25,                                    "unit": "milliseconds" },                                "name": "Injection impulse 3, cylinder 3"},
     {"id": "KONA_INJ_IMPULSE_3_CYL_4",  "path": "Engine", "fmt": {"bix": 376, "len": 16, "blsb": true,   "max": 2621.4,                                         "div": 25,                                    "unit": "milliseconds" },                                "name": "Injection impulse 3, cylinder 4"},
     {"id": "KONA_CYCLE_FUEL_CONS",      "path": "Fuel",   "fmt": {"bix": 416, "len": 8,  "max": 21.6189,                     "mul": 8.478,        "div": 100,                               "unit": "unknown" },                     "name": "Cycle fuel consumption"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED08"}, "freq": 5,
+  "signals": [
+    {"id": "KONA_12V_BAT_V", "path": "Battery", "fmt": {"bix": 64, "len": 16, "blsb": true, "max": 71.53,                     "div": 1000, "add": 6,                   "unit": "volts" },                                 "name": "12V battery voltage"},
+    {"id": "KONA_12V_BAT_T", "path": "Battery", "fmt": {"bix": 80, "len": 8,  "max": 143,   "min": -48,   "mul": 3, "div": 4, "add": -48,            "unit": "celsius" },              "name": "12V battery temperature"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "01A0"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023], "from": 2027 },
   "signals": [
