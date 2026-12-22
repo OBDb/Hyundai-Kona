@@ -1,0 +1,9 @@
+command_id: 7E0.01AD
+test_cases:
+- expected_values:
+    CKCB_P_SUP: 0
+    CKCB_P_WR_SUP: 0
+    CKC_OSEP_SUP: 0
+    CKC_P_SUP: 1
+    CKC_P_WR_SUP: 0
+  response: 7E80741AD01FFFF0000
