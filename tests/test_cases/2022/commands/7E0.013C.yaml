@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     CATEMP11: 563.5
   response: 7E804413C1793
+- expected_values:
+    CATEMP11: 836.7
+  response: 7E804413C223F
