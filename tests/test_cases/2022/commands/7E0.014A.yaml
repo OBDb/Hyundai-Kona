@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     APP_E: 15.29412
   response: 7E803414A27
+- expected_values:
+    APP_E: 21.96078
+  response: 7E803414A38
