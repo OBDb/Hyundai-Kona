@@ -6,3 +6,21 @@ test_cases:
     ECT_2: 81
     ECT_2_SUP: 1
   response: '7E8054167038179'
+- expected_values:
+    ECT_1: 99
+    ECT_1_SUP: 1
+    ECT_2: 80
+    ECT_2_SUP: 1
+  response: 7E8054167038B78
+- expected_values:
+    ECT_1: 104
+    ECT_1_SUP: 1
+    ECT_2: 100
+    ECT_2_SUP: 1
+  response: 7E805416703908C
+- expected_values:
+    ECT_1: 106
+    ECT_1_SUP: 1
+    ECT_2: 96
+    ECT_2_SUP: 1
+  response: '7E8054167039288'
