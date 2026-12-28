@@ -1,26 +1,14 @@
 command_id: 7E0.013C
 test_cases:
 - expected_values:
-    CATEMP11: 563.2
-  response: 7E804413C1790
+    CATEMP11: 559
+  response: 7E804413C1766
 - expected_values:
-    CATEMP11: 563.5
-  response: 7E804413C1793
+    CATEMP11: 601
+  response: 7E804413C190A
 - expected_values:
-    CATEMP11: 775.7
-  response: 7E804413C1FDD
-- expected_values:
-    CATEMP11: 807.6
-  response: 7E804413C211C
-- expected_values:
-    CATEMP11: 812.1
-  response: 7E804413C2149
-- expected_values:
-    CATEMP11: 818
-  response: 7E804413C2184
+    CATEMP11: 676.1
+  response: 7E804413C1BF9
 - expected_values:
     CATEMP11: 836.1
   response: 7E804413C2239
-- expected_values:
-    CATEMP11: 836.7
-  response: 7E804413C223F

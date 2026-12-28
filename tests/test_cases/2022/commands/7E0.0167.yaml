@@ -15,9 +15,9 @@ test_cases:
 - expected_values:
     ECT_1: 104
     ECT_1_SUP: 1
-    ECT_2: 100
+    ECT_2: 101
     ECT_2_SUP: 1
-  response: 7E805416703908C
+  response: 7E805416703908D
 - expected_values:
     ECT_1: 106
     ECT_1_SUP: 1
