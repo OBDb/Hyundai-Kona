@@ -4,5 +4,5 @@ test_cases:
     AAT: -40
   response: '7E803414600'
 - expected_values:
-    AAT: 15
-  response: '7E803414637'
+    AAT: 16
+  response: '7E803414638'
