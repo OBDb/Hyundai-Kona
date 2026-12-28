@@ -4,5 +4,8 @@ test_cases:
     APP_D: 14.90196
   response: '7E803414926'
 - expected_values:
+    APP_D: 15.68627
+  response: '7E803414928'
+- expected_values:
     APP_D: 21.96078
   response: '7E803414938'
